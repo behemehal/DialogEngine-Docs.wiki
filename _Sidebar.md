@@ -1,3 +1,3 @@
 ## Languages Available
-- Turkish
+- [Turkish](./Home-T.md)
 - [English](./Home-E.md)
