@@ -1,3 +1,3 @@
 ## Languages Available
 - Turkish
-- English
+- [English](/Home-E)
