@@ -1,9 +1,5 @@
 # [DialogEngine Wiki](#DialogEngine-wiki)
 
-## Languages Available
-- Turkish
-- English
-
 Table of contents:
 
 - Getting Started
